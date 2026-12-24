@@ -45,12 +45,3 @@ dashboard_ekraf_sumedang_py/
    python -m streamlit run app.py
    ```
 5. Aplikasi akan terbuka di browser pada `http://localhost:8501`.
-
-## Cara Deploy ke Streamlit Community Cloud
-1. *Push* seluruh berkas (kecuali `.venv/`) ke repositori GitHub publik.
-2. Buka [share.streamlit.io](https://share.streamlit.io) dan masuk dengan akun GitHub.
-3. Klik **Create app** / **New app**, lalu pilih:
-   - **Repository:** `<username>/dashboard-ekraf-sumedang-kelompok5`
-   - **Branch:** `main`
-   - **Main file path:** `app.py`
-4. Klik **Deploy!** hingga tautan publik (`https://....streamlit.app`) aktif.
